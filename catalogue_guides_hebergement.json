@@ -2,7 +2,7 @@
   "source": "https://hitpresence.com/guides-hebergement",
   "sitemap": "https://hitpresence.com/guides-hebergement/sitemap.xml",
   "total_guides": 10,
-  "total_pdf": 0,
+  "total_pdf": 10,
   "guides": [
     {
       "slug": "fastcomet-vs-ionos-hebergement-pme-tpe",
@@ -10,8 +10,8 @@
       "description": "Comparatif technique FastComet vs IONOS pour hébergement PME sans admin : transparence tarifaire, SSL, backups et sécurité analysés sans options cachées.",
       "date_publication": "2026-11-29",
       "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-ionos-hebergement-pme-tpe.html",
-      "url_pdf": null,
-      "pdf_disponible": false
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-ionos-hebergement-pme-tpe.pdf",
+      "pdf_disponible": true
     },
     {
       "slug": "fastcomet-vs-planethoster-the-world-cpanel",
@@ -19,8 +19,8 @@
       "description": "Comparatif technique FastComet vs PlanetHoster sur hébergement cloud cPanel : allocation CPU/RAM, gestion multi-domaines et SSL. Analyse objective pour choisir la solution adaptée à vos besoins.",
       "date_publication": "2026-11-28",
       "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-planethoster-the-world-cpanel.html",
-      "url_pdf": null,
-      "pdf_disponible": false
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-planethoster-the-world-cpanel.pdf",
+      "pdf_disponible": true
     },
     {
       "slug": "fastcomet-vs-infomaniak-hebergement-wordpress",
@@ -28,8 +28,8 @@
       "description": "Comparatif technique FastComet vs Infomaniak : TTFB, sauvegardes et support pour WordPress. Analyse des performances, migrations et coûts pour choisir l",
       "date_publication": "2026-11-27",
       "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-infomaniak-hebergement-wordpress.html",
-      "url_pdf": null,
-      "pdf_disponible": false
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-infomaniak-hebergement-wordpress.pdf",
+      "pdf_disponible": true
     },
     {
       "slug": "fastcomet-vs-hostinger-renouvellement-cpanel",
@@ -37,8 +37,8 @@
       "description": "Comparatif technique FastComet vs Hostinger 2026 : coût réel sur 3 ans, cPanel vs hPanel, migration sans coupure et support. Analyse neutre et sourcée pour décideurs.",
       "date_publication": "2026-11-26",
       "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-hostinger-renouvellement-cpanel.html",
-      "url_pdf": null,
-      "pdf_disponible": false
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-hostinger-renouvellement-cpanel.pdf",
+      "pdf_disponible": true
     },
     {
       "slug": "hebergement-site-artisan-pme-sans-maintenance",
@@ -46,8 +46,8 @@
       "description": "Comparatif objectif 2026 des hébergements web pour artisans et PME : hébergeurs d",
       "date_publication": "2026-11-25",
       "url_guide": "https://hitpresence.com/guides-hebergement/hebergement-site-artisan-pme-sans-maintenance.html",
-      "url_pdf": null,
-      "pdf_disponible": false
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-hebergement-site-artisan-pme-sans-maintenance.pdf",
+      "pdf_disponible": true
     },
     {
       "slug": "fastcomet-vs-siteground-performance-renouvellement",
@@ -55,8 +55,8 @@
       "description": "Comparatif technique FastComet vs SiteGround sur 3 ans : NVMe, coût total et espace disque. Analyse neutre des performances, TCO et panels pour choisir en toute objectivité.",
       "date_publication": "2026-11-25",
       "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-siteground-performance-renouvellement.html",
-      "url_pdf": null,
-      "pdf_disponible": false
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-siteground-performance-renouvellement.pdf",
+      "pdf_disponible": true
     },
     {
       "slug": "fastcomet-vs-ovh-hebergement-web",
@@ -64,8 +64,8 @@
       "description": "Comparatif technique 2026 entre FastComet (cPanel managé NVMe) et OVHcloud (infrastructure européenne généraliste) : gestion, sauvegardes, coûts et cas d",
       "date_publication": "2026-11-25",
       "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-ovh-hebergement-web.html",
-      "url_pdf": null,
-      "pdf_disponible": false
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-ovh-hebergement-web.pdf",
+      "pdf_disponible": true
     },
     {
       "slug": "fastcomet-vs-o2switch-offre-unique-nvme",
@@ -73,8 +73,8 @@
       "description": "Comparatif technique FastComet vs o2switch : NVMe international ou hébergement français illimité ? Analyse des datacenters, isolation des ressources et critères de choix pour votre projet web.",
       "date_publication": "2026-11-25",
       "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-o2switch-offre-unique-nvme.html",
-      "url_pdf": null,
-      "pdf_disponible": false
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-o2switch-offre-unique-nvme.pdf",
+      "pdf_disponible": true
     },
     {
       "slug": "fastcomet-vs-lws-hebergement-professionnel",
@@ -82,8 +82,8 @@
       "description": "Comparatif technique objectif entre FastComet et LWS pour héberger un site d",
       "date_publication": "2026-11-25",
       "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-lws-hebergement-professionnel.html",
-      "url_pdf": null,
-      "pdf_disponible": false
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-lws-hebergement-professionnel.pdf",
+      "pdf_disponible": true
     },
     {
       "slug": "fastcomet-vs-cloudways-gestion-serveur",
@@ -91,8 +91,8 @@
       "description": "Comparatif technique FastComet vs Cloudways : hébergement managé cPanel tout-en-un vs cloud managé sans messagerie native. Critères clés : architecture, simplicité, migration et coûts.",
       "date_publication": "2026-11-25",
       "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-cloudways-gestion-serveur.html",
-      "url_pdf": null,
-      "pdf_disponible": false
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-cloudways-gestion-serveur.pdf",
+      "pdf_disponible": true
     }
   ]
 }
