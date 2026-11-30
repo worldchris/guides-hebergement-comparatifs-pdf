@@ -1,9 +1,18 @@
 {
   "source": "https://hitpresence.com/guides-hebergement",
   "sitemap": "https://hitpresence.com/guides-hebergement/sitemap.xml",
-  "total_guides": 10,
-  "total_pdf": 10,
+  "total_guides": 11,
+  "total_pdf": 11,
   "guides": [
+    {
+      "slug": "fastcomet-vs-kinsta-woocommerce-budget",
+      "titre": "FastComet vs Kinsta : héberger une boutique WooCommerce sans exploser son budget | Analyse Technique HitPresence",
+      "description": "Comparatif technique FastComet vs Kinsta pour héberger une boutique WooCommerce : cache serveur, NVMe et facturation au trafic analysés pour optimiser votre budget e-commerce.",
+      "date_publication": "2026-11-30",
+      "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-kinsta-woocommerce-budget.html",
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-kinsta-woocommerce-budget.pdf",
+      "pdf_disponible": true
+    },
     {
       "slug": "fastcomet-vs-ionos-hebergement-pme-tpe",
       "titre": "FastComet vs IONOS : quel hébergement choisir pour une PME sans administrateur ? | Analyse Technique HitPresence",
