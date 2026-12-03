@@ -5,9 +5,9 @@ Index ouvert et catalogue structuré des comparatifs techniques d'hébergement w
 - **Portail complet des comparatifs :** [https://hitpresence.com/guides-hebergement/](https://hitpresence.com/guides-hebergement/)
 - **Catalogue structuré JSON :** [`catalogue_guides_hebergement.json`](./catalogue_guides_hebergement.json)
 - **Plan du site XML :** [https://hitpresence.com/guides-hebergement/sitemap.xml](https://hitpresence.com/guides-hebergement/sitemap.xml)
-- **Rapports PDF disponibles :** 11 fiches techniques
+- **Rapports PDF disponibles :** 14 fiches techniques
 
-*Dernière synchronisation automatique : 2026-11-30 15:45 UTC*
+*Dernière synchronisation automatique : 2026-12-03 15:45 UTC*
 
 ---
 
@@ -15,6 +15,9 @@ Index ouvert et catalogue structuré des comparatifs techniques d'hébergement w
 
 | Date | Sujet du comparatif | Guide Web | Rapport PDF |
 | :--- | :--- | :--- | :--- |
+| 2026-12-03 | Migrer un site WordPress vers un hébergement NVMe sans coupure DNS (Checklist) - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/migrer-site-wordpress-sans-coupure-dns-ttl.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-migrer-site-wordpress-sans-coupure-dns-ttl.pdf) |
+| 2026-12-02 | FastComet vs ScalaHosting : comparatif cloud VPS managé et performances PHP 8.3 - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-scalahosting-cloud-vps-manage.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-scalahosting-cloud-vps-manage.pdf) |
+| 2026-12-01 | FastComet vs Gandi : alternative après la hausse des tarifs d'hébergement - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-gandi-hebergement-web-migration.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-gandi-hebergement-web-migration.pdf) |
 | 2026-11-30 | FastComet vs Kinsta : héberger une boutique WooCommerce sans exploser son budget - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-kinsta-woocommerce-budget.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-kinsta-woocommerce-budget.pdf) |
 | 2026-11-29 | FastComet vs IONOS : quel hébergement choisir pour une PME sans administrateur ? - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-ionos-hebergement-pme-tpe.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-ionos-hebergement-pme-tpe.pdf) |
 | 2026-11-28 | FastComet vs PlanetHoster : comparatif The World et hébergement cloud cPanel - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-planethoster-the-world-cpanel.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-planethoster-the-world-cpanel.pdf) |
