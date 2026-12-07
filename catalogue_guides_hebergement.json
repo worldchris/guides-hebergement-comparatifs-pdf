@@ -1,9 +1,45 @@
 {
   "source": "https://hitpresence.com/guides-hebergement",
   "sitemap": "https://hitpresence.com/guides-hebergement/sitemap.xml",
-  "total_guides": 14,
-  "total_pdf": 14,
+  "total_guides": 18,
+  "total_pdf": 18,
   "guides": [
+    {
+      "slug": "fastcomet-vs-runcloud-comparatif-hebergement-gere-php-8-3-mysql-8-0",
+      "titre": "FastComet vs RunCloud : hébergement géré PHP 8.3 et MySQL 8.0 en 2026 | Analyse Technique HitPresence",
+      "description": "Comparatif technique 2026 : FastComet vs RunCloud pour hébergement PHP 8.3 et MySQL 8.0. Performances, coûts et complexité d",
+      "date_publication": "2026-12-07",
+      "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-runcloud-comparatif-hebergement-gere-php-8-3-mysql-8-0.html",
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-runcloud-comparatif-hebergement-gere-php-8-3-mysql-8-0.pdf",
+      "pdf_disponible": true
+    },
+    {
+      "slug": "reduire-ttfb-wordpress-cache-nvme-cloudflare",
+      "titre": "Passer sous la barre des 200 ms de TTFB sur WordPress : serveur NVMe et CDN | Analyse Technique HitPresence",
+      "description": "Comparatif technique objectif entre serveur HDD standard et NVMe + CDN Cloudflare sur WordPress : impact sur TTFB, Core Web Vitals et SEO. Analyse des coûts et cas d",
+      "date_publication": "2026-12-06",
+      "url_guide": "https://hitpresence.com/guides-hebergement/reduire-ttfb-wordpress-cache-nvme-cloudflare.html",
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-reduire-ttfb-wordpress-cache-nvme-cloudflare.pdf",
+      "pdf_disponible": true
+    },
+    {
+      "slug": "hebergement-agence-web-multi-sites-clients",
+      "titre": "Hébergement pour freelance et agence web : centraliser 15 sites clients sous cPanel | Analyse Technique HitPresence",
+      "description": "Comparatif technique entre hébergement centralisé (FastComet) et multi-comptes dispersés pour 15 sites clients sous cPanel. Focus sur isolation, outils dev et staging.",
+      "date_publication": "2026-12-05",
+      "url_guide": "https://hitpresence.com/guides-hebergement/hebergement-agence-web-multi-sites-clients.html",
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-hebergement-agence-web-multi-sites-clients.pdf",
+      "pdf_disponible": true
+    },
+    {
+      "slug": "limite-inodes-hebergement-mutualise-solutions",
+      "titre": "Limite d'inodes sur hébergement mutualisé : diagnostic et architecture NVMe adaptée | Analyse Technique HitPresence",
+      "description": "Découvrez comment diagnostiquer les limites d",
+      "date_publication": "2026-12-04",
+      "url_guide": "https://hitpresence.com/guides-hebergement/limite-inodes-hebergement-mutualise-solutions.html",
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-limite-inodes-hebergement-mutualise-solutions.pdf",
+      "pdf_disponible": true
+    },
     {
       "slug": "migrer-site-wordpress-sans-coupure-dns-ttl",
       "titre": "Migrer un site WordPress vers un hébergement NVMe sans coupure DNS (Checklist) | Analyse Technique HitPresence",

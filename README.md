@@ -5,9 +5,9 @@ Index ouvert et catalogue structuré des comparatifs techniques d'hébergement w
 - **Portail complet des comparatifs :** [https://hitpresence.com/guides-hebergement/](https://hitpresence.com/guides-hebergement/)
 - **Catalogue structuré JSON :** [`catalogue_guides_hebergement.json`](./catalogue_guides_hebergement.json)
 - **Plan du site XML :** [https://hitpresence.com/guides-hebergement/sitemap.xml](https://hitpresence.com/guides-hebergement/sitemap.xml)
-- **Rapports PDF disponibles :** 14 fiches techniques
+- **Rapports PDF disponibles :** 18 fiches techniques
 
-*Dernière synchronisation automatique : 2026-12-03 15:45 UTC*
+*Dernière synchronisation automatique : 2026-12-07 15:45 UTC*
 
 ---
 
@@ -15,6 +15,10 @@ Index ouvert et catalogue structuré des comparatifs techniques d'hébergement w
 
 | Date | Sujet du comparatif | Guide Web | Rapport PDF |
 | :--- | :--- | :--- | :--- |
+| 2026-12-07 | FastComet vs RunCloud : hébergement géré PHP 8.3 et MySQL 8.0 en 2026 - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-runcloud-comparatif-hebergement-gere-php-8-3-mysql-8-0.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-runcloud-comparatif-hebergement-gere-php-8-3-mysql-8-0.pdf) |
+| 2026-12-06 | Passer sous la barre des 200 ms de TTFB sur WordPress : serveur NVMe et CDN - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/reduire-ttfb-wordpress-cache-nvme-cloudflare.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-reduire-ttfb-wordpress-cache-nvme-cloudflare.pdf) |
+| 2026-12-05 | Hébergement pour freelance et agence web : centraliser 15 sites clients sous cPanel - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/hebergement-agence-web-multi-sites-clients.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-hebergement-agence-web-multi-sites-clients.pdf) |
+| 2026-12-04 | Limite d'inodes sur hébergement mutualisé : diagnostic et architecture NVMe adaptée - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/limite-inodes-hebergement-mutualise-solutions.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-limite-inodes-hebergement-mutualise-solutions.pdf) |
 | 2026-12-03 | Migrer un site WordPress vers un hébergement NVMe sans coupure DNS (Checklist) - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/migrer-site-wordpress-sans-coupure-dns-ttl.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-migrer-site-wordpress-sans-coupure-dns-ttl.pdf) |
 | 2026-12-02 | FastComet vs ScalaHosting : comparatif cloud VPS managé et performances PHP 8.3 - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-scalahosting-cloud-vps-manage.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-scalahosting-cloud-vps-manage.pdf) |
 | 2026-12-01 | FastComet vs Gandi : alternative après la hausse des tarifs d'hébergement - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-gandi-hebergement-web-migration.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-gandi-hebergement-web-migration.pdf) |
