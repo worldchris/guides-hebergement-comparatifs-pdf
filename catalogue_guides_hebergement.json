@@ -1,9 +1,36 @@
 {
   "source": "https://hitpresence.com/guides-hebergement",
   "sitemap": "https://hitpresence.com/guides-hebergement/sitemap.xml",
-  "total_guides": 18,
-  "total_pdf": 18,
+  "total_guides": 21,
+  "total_pdf": 21,
   "guides": [
+    {
+      "slug": "fastcomet-vs-dreamhost-sauvegarde-hors-site-automatisee-2026",
+      "titre": "FastComet vs DreamHost : sauvegardes hors-site automatisées en 2026 | Analyse Technique HitPresence",
+      "description": "Comparatif technique 2026 : sauvegardes 3-2-1 automatisées hors-site entre FastComet et DreamHost. Fiabilité, fréquence et restauration analysées pour hébergement web.",
+      "date_publication": "2026-12-10",
+      "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-dreamhost-sauvegarde-hors-site-automatisee-2026.html",
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-dreamhost-sauvegarde-hors-site-automatisee-2026.pdf",
+      "pdf_disponible": true
+    },
+    {
+      "slug": "fastcomet-vs-wp-engine-migration-woocommerce-vers-nvme-2026",
+      "titre": "FastComet vs WP Engine : migration WooCommerce vers serveur NVMe en 2026 | Analyse Technique HitPresence",
+      "description": "Comparatif technique 2026 : migration WooCommerce sans coupure de WP Engine vers FastComet sur NVMe. Analyse des temps d",
+      "date_publication": "2026-12-09",
+      "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-wp-engine-migration-woocommerce-vers-nvme-2026.html",
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-wp-engine-migration-woocommerce-vers-nvme-2026.pdf",
+      "pdf_disponible": true
+    },
+    {
+      "slug": "fastcomet-vs-contaibo-problemes-latence-vps-europe-asie-2026",
+      "titre": "FastComet vs Contabo : latence TTFB entre Europe et Asie en 2026 | Analyse Technique HitPresence",
+      "description": "Comparatif technique 2026 : FastComet vs Contabo sur la latence TTFB Europe-Asie. Analyse factuelle des VPS pour choisir la solution optimale selon vos besoins.",
+      "date_publication": "2026-12-08",
+      "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-contaibo-problemes-latence-vps-europe-asie-2026.html",
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-contaibo-problemes-latence-vps-europe-asie-2026.pdf",
+      "pdf_disponible": true
+    },
     {
       "slug": "fastcomet-vs-runcloud-comparatif-hebergement-gere-php-8-3-mysql-8-0",
       "titre": "FastComet vs RunCloud : hébergement géré PHP 8.3 et MySQL 8.0 en 2026 | Analyse Technique HitPresence",
