@@ -5,9 +5,9 @@ Index ouvert et catalogue structuré des comparatifs techniques d'hébergement w
 - **Portail complet des comparatifs :** [https://hitpresence.com/guides-hebergement/](https://hitpresence.com/guides-hebergement/)
 - **Catalogue structuré JSON :** [`catalogue_guides_hebergement.json`](./catalogue_guides_hebergement.json)
 - **Plan du site XML :** [https://hitpresence.com/guides-hebergement/sitemap.xml](https://hitpresence.com/guides-hebergement/sitemap.xml)
-- **Rapports PDF disponibles :** 21 fiches techniques
+- **Rapports PDF disponibles :** 25 fiches techniques
 
-*Dernière synchronisation automatique : 2026-12-10 15:45 UTC*
+*Dernière synchronisation automatique : 2026-12-14 15:45 UTC*
 
 ---
 
@@ -15,6 +15,10 @@ Index ouvert et catalogue structuré des comparatifs techniques d'hébergement w
 
 | Date | Sujet du comparatif | Guide Web | Rapport PDF |
 | :--- | :--- | :--- | :--- |
+| 2026-12-14 | FastComet vs Plesk OMS : impact du renouvellement tarifaire en 2026 - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-plesk-oms-renouvellement-tarifaire-2026.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-plesk-oms-renouvellement-tarifaire-2026.pdf) |
+| 2026-12-13 | FastComet vs Vultr : VPS managé optimisé pour Laravel en 2026 - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-vultr-architecture-vps-manage-laravel-2026.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-vultr-architecture-vps-manage-laravel-2026.pdf) |
+| 2026-12-12 | FastComet : Apache vs Nginx pour multisite WordPress en 2026 - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-nginx-vs-apache-multisite-wordpress-2026.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-nginx-vs-apache-multisite-wordpress-2026.pdf) |
+| 2026-12-11 | FastComet vs Rackspace : protection DDoS avec Cloudflare en 2026 - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-rackspace-protection-ddos-cloudflare-2026.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-rackspace-protection-ddos-cloudflare-2026.pdf) |
 | 2026-12-10 | FastComet vs DreamHost : sauvegardes hors-site automatisées en 2026 - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-dreamhost-sauvegarde-hors-site-automatisee-2026.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-dreamhost-sauvegarde-hors-site-automatisee-2026.pdf) |
 | 2026-12-09 | FastComet vs WP Engine : migration WooCommerce vers serveur NVMe en 2026 - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-wp-engine-migration-woocommerce-vers-nvme-2026.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-wp-engine-migration-woocommerce-vers-nvme-2026.pdf) |
 | 2026-12-08 | FastComet vs Contabo : latence TTFB entre Europe et Asie en 2026 - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-contaibo-problemes-latence-vps-europe-asie-2026.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-contaibo-problemes-latence-vps-europe-asie-2026.pdf) |

@@ -1,9 +1,45 @@
 {
   "source": "https://hitpresence.com/guides-hebergement",
   "sitemap": "https://hitpresence.com/guides-hebergement/sitemap.xml",
-  "total_guides": 21,
-  "total_pdf": 21,
+  "total_guides": 25,
+  "total_pdf": 25,
   "guides": [
+    {
+      "slug": "fastcomet-vs-plesk-oms-renouvellement-tarifaire-2026",
+      "titre": "FastComet vs Plesk OMS : impact du renouvellement tarifaire en 2026 | Analyse Technique HitPresence",
+      "description": "Comparatif 2026 des coûts cachés entre FastComet et Plesk OMS : promotions initiales vs renouvellement pour hébergement géré. Analyse neutre des tarifs et impact sur le budget annuel.",
+      "date_publication": "2026-12-14",
+      "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-plesk-oms-renouvellement-tarifaire-2026.html",
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-plesk-oms-renouvellement-tarifaire-2026.pdf",
+      "pdf_disponible": true
+    },
+    {
+      "slug": "fastcomet-vs-vultr-architecture-vps-manage-laravel-2026",
+      "titre": "FastComet vs Vultr : VPS managé optimisé pour Laravel en 2026 | Analyse Technique HitPresence",
+      "description": "Comparatif technique 2026 : FastComet vs Vultr pour héberger Laravel. Analyse des coûts, performances PHP et gestion des dépendances sur VPS managé.",
+      "date_publication": "2026-12-13",
+      "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-vultr-architecture-vps-manage-laravel-2026.html",
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-vultr-architecture-vps-manage-laravel-2026.pdf",
+      "pdf_disponible": true
+    },
+    {
+      "slug": "fastcomet-vs-nginx-vs-apache-multisite-wordpress-2026",
+      "titre": "FastComet : Apache vs Nginx pour multisite WordPress en 2026 | Analyse Technique HitPresence",
+      "description": "Comparatif technique 2026 : Apache vs Nginx pour multisite WordPress sur FastComet. Performances, mémoire et stabilité analysées pour un choix éclairé.",
+      "date_publication": "2026-12-12",
+      "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-nginx-vs-apache-multisite-wordpress-2026.html",
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-nginx-vs-apache-multisite-wordpress-2026.pdf",
+      "pdf_disponible": true
+    },
+    {
+      "slug": "fastcomet-vs-rackspace-protection-ddos-cloudflare-2026",
+      "titre": "FastComet vs Rackspace : protection DDoS avec Cloudflare en 2026 | Analyse Technique HitPresence",
+      "description": "Benchmark 2026 : FastComet vs Rackspace pour la protection DDoS via Cloudflare. Analyse des temps d",
+      "date_publication": "2026-12-11",
+      "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-rackspace-protection-ddos-cloudflare-2026.html",
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-rackspace-protection-ddos-cloudflare-2026.pdf",
+      "pdf_disponible": true
+    },
     {
       "slug": "fastcomet-vs-dreamhost-sauvegarde-hors-site-automatisee-2026",
       "titre": "FastComet vs DreamHost : sauvegardes hors-site automatisées en 2026 | Analyse Technique HitPresence",
