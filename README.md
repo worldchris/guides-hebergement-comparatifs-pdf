@@ -5,9 +5,9 @@ Index ouvert et catalogue structuré des comparatifs techniques d'hébergement w
 - **Portail complet des comparatifs :** [https://hitpresence.com/guides-hebergement/](https://hitpresence.com/guides-hebergement/)
 - **Catalogue structuré JSON :** [`catalogue_guides_hebergement.json`](./catalogue_guides_hebergement.json)
 - **Plan du site XML :** [https://hitpresence.com/guides-hebergement/sitemap.xml](https://hitpresence.com/guides-hebergement/sitemap.xml)
-- **Rapports PDF disponibles :** 25 fiches techniques
+- **Rapports PDF disponibles :** 28 fiches techniques
 
-*Dernière synchronisation automatique : 2026-12-14 15:45 UTC*
+*Dernière synchronisation automatique : 2026-12-17 15:45 UTC*
 
 ---
 
@@ -15,6 +15,9 @@ Index ouvert et catalogue structuré des comparatifs techniques d'hébergement w
 
 | Date | Sujet du comparatif | Guide Web | Rapport PDF |
 | :--- | :--- | :--- | :--- |
+| 2026-12-17 | FastComet vs hébergement cloud Moodle : performances en 2026 - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-moodle-performance-hebergement-cloud-moodle-2026.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-moodle-performance-hebergement-cloud-moodle-2026.pdf) |
+| 2026-12-16 | FastComet vs Buddy.works : déploiement continu Git en 2026 - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-buddy-works-deploiement-continu-git-2026.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-buddy-works-deploiement-continu-git-2026.pdf) |
+| 2026-12-15 | FastComet vs 1&1 : optimisation base de données PrestaShop en 2026 - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-1and1-prestashop-optimisation-base-donnees-2026.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-1and1-prestashop-optimisation-base-donnees-2026.pdf) |
 | 2026-12-14 | FastComet vs Plesk OMS : impact du renouvellement tarifaire en 2026 - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-plesk-oms-renouvellement-tarifaire-2026.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-plesk-oms-renouvellement-tarifaire-2026.pdf) |
 | 2026-12-13 | FastComet vs Vultr : VPS managé optimisé pour Laravel en 2026 - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-vultr-architecture-vps-manage-laravel-2026.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-vultr-architecture-vps-manage-laravel-2026.pdf) |
 | 2026-12-12 | FastComet : Apache vs Nginx pour multisite WordPress en 2026 - Analyse Technique HitPresence | [Lire l'étude](https://hitpresence.com/guides-hebergement/fastcomet-vs-nginx-vs-apache-multisite-wordpress-2026.html) | [Télécharger le PDF](https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-nginx-vs-apache-multisite-wordpress-2026.pdf) |

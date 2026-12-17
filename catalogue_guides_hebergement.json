@@ -1,9 +1,36 @@
 {
   "source": "https://hitpresence.com/guides-hebergement",
   "sitemap": "https://hitpresence.com/guides-hebergement/sitemap.xml",
-  "total_guides": 25,
-  "total_pdf": 25,
+  "total_guides": 28,
+  "total_pdf": 28,
   "guides": [
+    {
+      "slug": "fastcomet-vs-moodle-performance-hebergement-cloud-moodle-2026",
+      "titre": "FastComet vs hébergement cloud Moodle : performances en 2026 | Analyse Technique HitPresence",
+      "description": "Comparatif 2026 des performances FastComet vs hébergement cloud Moodle pour Moodle : ressources, temps de chargement et stabilité. Analyse technique neutre et checklist de migration.",
+      "date_publication": "2026-12-17",
+      "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-moodle-performance-hebergement-cloud-moodle-2026.html",
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-moodle-performance-hebergement-cloud-moodle-2026.pdf",
+      "pdf_disponible": true
+    },
+    {
+      "slug": "fastcomet-vs-buddy-works-deploiement-continu-git-2026",
+      "titre": "FastComet vs Buddy.works : déploiement continu Git en 2026 | Analyse Technique HitPresence",
+      "description": "Comparatif technique 2026 : FastComet vs Buddy.works pour le déploiement continu Git. Analyse des temps de déploiement, intégration Git et facilité de mise à jour pour projets web.",
+      "date_publication": "2026-12-16",
+      "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-buddy-works-deploiement-continu-git-2026.html",
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-buddy-works-deploiement-continu-git-2026.pdf",
+      "pdf_disponible": true
+    },
+    {
+      "slug": "fastcomet-vs-1and1-prestashop-optimisation-base-donnees-2026",
+      "titre": "FastComet vs 1&1 : optimisation base de données PrestaShop en 2026 | Analyse Technique HitPresence",
+      "description": "Benchmark 2026 des performances SQL PrestaShop entre FastComet et 1&1 : temps de réponse, indexation et optimisation base de données pour e-commerce.",
+      "date_publication": "2026-12-15",
+      "url_guide": "https://hitpresence.com/guides-hebergement/fastcomet-vs-1and1-prestashop-optimisation-base-donnees-2026.html",
+      "url_pdf": "https://hitpresence.com/guides-hebergement/pdf/checklist-fastcomet-vs-1and1-prestashop-optimisation-base-donnees-2026.pdf",
+      "pdf_disponible": true
+    },
     {
       "slug": "fastcomet-vs-plesk-oms-renouvellement-tarifaire-2026",
       "titre": "FastComet vs Plesk OMS : impact du renouvellement tarifaire en 2026 | Analyse Technique HitPresence",
